@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" role="img" aria-labelledby="t d">
+<title id="t">Subtitle timeline shift</title><desc id="d">Two subtitle cue blocks slide along a timeline.</desc>
+<rect width="720" height="180" rx="18" fill="#111827"/>
+<g stroke="#475569" stroke-width="2"><path d="M56 90H664"/><path d="M120 78v24M240 78v24M360 78v24M480 78v24M600 78v24"/></g>
+<g fill="#64748b" font-family="monospace" font-size="12"><text x="110" y="126">00:00</text><text x="230" y="126">00:10</text><text x="350" y="126">00:20</text><text x="470" y="126">00:30</text><text x="590" y="126">00:40</text></g>
+<rect x="145" y="54" width="116" height="24" rx="6" fill="#38bdf8"><animate attributeName="x" values="145;205;145" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="330" y="96" width="150" height="18" rx="5" fill="#a78bfa"><animate attributeName="x" values="330;390;330" dur="4s" repeatCount="indefinite"/></rect>
+<text x="56" y="34" fill="#e2e8f0" font-family="sans-serif" font-size="18" font-weight="700">SRT SHIFT / TIMELINE OFFSET</text></svg>
